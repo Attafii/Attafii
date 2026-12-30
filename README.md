@@ -1,7 +1,10 @@
 ![OpBento](https://opbento.vercel.app/api/bento/image?g=Attafii&z=5c5e8)
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Attafii/Attafii/main/assets/attafi-orbit.svg" width="100%" alt="Ahmed Attafi — frontend engineering, automotive QA and product design" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Attafii/Attafii/main/assets/attafi-orbit-v2.svg" />
+    <img src="https://raw.githubusercontent.com/Attafii/Attafii/main/assets/attafi-orbit-v2.gif" width="100%" alt="Ahmed Attafi — Frontend Engineer, QA and Product Design" />
+  </picture>
   <br/><br/>
   <a href="https://attafii.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-6D3CCB?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/ahmed-attafi/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-7957C9?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -11,7 +14,7 @@
   <br/><br/>
   <h2>The best ideas survive the details.</h2>
   <p>I design what people see. I engineer what they trust.</p>
-  <p>Software developer · Automotive QA engineer · Product designer</p>
+  <p>Software developer · QA engineer · Product designer</p>
   <p>Bridging thoughtful interfaces, dependable software, and the discipline of testing.</p>
 </div>
 
@@ -41,12 +44,19 @@
 <p>A focused place to discover research and technology news.</p>
 </td>
 <td width="50%" valign="top">
+<a href="https://draftr.attafii.dev/"><img src="https://raw.githubusercontent.com/Attafii/Attafii/main/assets/draftr-website.jpg" alt="Draftr website screenshot" width="100%" /></a>
 <h3><a href="https://draftr.attafii.dev/">Draftr ↗</a></h3>
 <p>A browser-based workspace for creating and working with PDFs, Word and Markdown documents.</p>
-<hr/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://foliomuse.attafii.dev/"><img src="https://raw.githubusercontent.com/Attafii/Attafii/main/assets/foliomuse-website.jpg" alt="FolioMuse website screenshot" width="100%" /></a>
 <h3><a href="https://foliomuse.attafii.dev/">FolioMuse ↗</a></h3>
 <p>Discover developer and designer portfolios, one thoughtful interface at a time.</p>
-<hr/>
+</td>
+<td width="50%" valign="top">
+<a href="https://clarityai.attafii.dev/"><img src="https://raw.githubusercontent.com/Attafii/Attafii/main/assets/clarity-ai-website.jpg" alt="Clarity AI website screenshot" width="100%" /></a>
 <h3><a href="https://clarityai.attafii.dev/">Clarity AI ↗</a></h3>
 <p>A VS Code extension for AI-assisted developer workflows.</p>
 </td>
@@ -63,7 +73,7 @@
 <tr>
 <td width="33%" valign="top"><h3>◈ Design</h3><p>Make the first interaction feel intentional. Clarity, typography, motion and usability.</p></td>
 <td width="33%" valign="top"><h3>◇ Engineering</h3><p>Build for the next iteration, not only the first demo. Simple architecture and reliable behavior.</p></td>
-<td width="33%" valign="top"><h3>◎ Quality</h3><p>Test what can go wrong. My automotive QA background makes verification part of the creative process.</p></td>
+<td width="33%" valign="top"><h3>◎ Quality</h3><p>Test what can go wrong. My QA background makes verification part of the creative process.</p></td>
 </tr>
 </table>
 
@@ -81,7 +91,7 @@
 </div>
 
 - **Product engineering:** Next.js, React, TypeScript, Flutter, C# and Python
-- **Automotive QA:** HMI and infotainment, CANoe/CAPL, diagnostics, requirements-driven testing
+- **Quality assurance:** HMI and infotainment, CANoe/CAPL, diagnostics, requirements-driven testing
 - **Design:** Figma, responsive interfaces, accessibility and motion
 
 <div align="center">

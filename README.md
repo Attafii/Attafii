@@ -87,12 +87,13 @@
 <img src="https://raw.githubusercontent.com/Attafii/Attafii/main/assets/att-toolkit-contact.svg" alt="03 — Toolkit and contact" width="100%" />
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,cpp,py,cs,arduino,raspberrypi,docker,jenkins,azure,firebase,git,github,vscode,linux&perline=8" alt="Technology tools" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,figma,py,git,github,postgres,docker,flutter,cs&perline=6" alt="Next.js, React, TypeScript, Tailwind CSS, Figma, Python, Git, GitHub, PostgreSQL, Docker, Flutter and C#" />
 </div>
 
-- **Product engineering:** Next.js, React, TypeScript, Flutter, C# and Python
-- **Quality assurance:** HMI and infotainment, CANoe/CAPL, diagnostics, requirements-driven testing
-- **Design:** Figma, responsive interfaces, accessibility and motion
+- **Frontend engineering:** Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML and CSS
+- **Quality assurance:** Python, CANoe, CAPL, Jira, diagnostics, HMI testing and requirements-driven verification
+- **Product design:** Figma, responsive UI, accessibility, interaction and motion design
+- **Supporting stack:** Git, GitHub, Docker, PostgreSQL, Flutter and C#
 
 <div align="center">
   <h2>Let's make something worth using.</h2>

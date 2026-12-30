@@ -1,64 +1,91 @@
 ![OpBento](https://opbento.vercel.app/api/bento/image?g=Attafii&z=5c5e8)
 
 <div align="center">
-
-# Ahmed Attafi
-
-**Software Developer · Automotive QA Engineer · Product Designer**
-
-> The best ideas survive the details.
-
-[Explore my portfolio](https://attafii.dev/) · [LinkedIn](https://www.linkedin.com/in/ahmed-attafi/) · [X](https://x.com/ahmedattafi_) · [Medium](https://medium.com/@attafii)
-
+  <img src="https://raw.githubusercontent.com/Attafii/Attafii/main/assets/attafi-orbit.svg" width="100%" alt="Ahmed Attafi — frontend engineering, automotive QA and product design" />
+  <br/><br/>
+  <a href="https://attafii.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-6D3CCB?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/ahmed-attafi/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-7957C9?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/ahmedattafi_"><img alt="X" src="https://img.shields.io/badge/X-211B35?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://medium.com/@attafii"><img alt="Medium" src="https://img.shields.io/badge/MEDIUM-AD4C9C?style=for-the-badge&logo=medium&logoColor=white" /></a>
+  <a href="mailto:ahmed.attafi@outlook.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-C43B86?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
+  <br/><br/>
+  <h2>The best ideas survive the details.</h2>
+  <p>I design what people see. I engineer what they trust.</p>
+  <p>Software developer · Automotive QA engineer · Product designer</p>
+  <p>Bridging thoughtful interfaces, dependable software, and the discipline of testing.</p>
 </div>
 
----
+<br/>
 
-## The Attafi workbench
+<img src="https://raw.githubusercontent.com/Attafii/Attafii/main/assets/att-selected-work.svg" alt="01 — Selected work" width="100%" />
 
-I build things that are useful, reliable, and memorable. My background in automotive software testing shapes how I develop products: care about what happens when something fails, not just what happens when it works.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://sakinah.attafii.dev/"><img src="https://sakinah.attafii.dev/social-preview-dual-v1.png" alt="Sakinah Chrome and Windows interfaces" width="100%" /></a>
+<h3><a href="https://sakinah.attafii.dev/">Sakinah ↗</a></h3>
+<p>Quran, Hadith and remembrance in a calm Chrome and Windows experience.</p>
+<p><a href="https://github.com/Attafii/Sakinah">Chrome source</a> · <a href="https://github.com/Attafii/Sakinah_Companion">Windows source</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://cakey.attafii.dev/"><img src="https://cakey.attafii.dev/opengraph-image" alt="Cakey celebration experience" width="100%" /></a>
+<h3><a href="https://cakey.attafii.dev/">Cakey ↗</a></h3>
+<p>A little piece of the internet for creating personal digital celebrations.</p>
+<p>Interactive design · Web application</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://distiller.attafii.dev/"><img src="https://distiller.attafii.dev/social-preview-v2.png" alt="Distiller research discovery" width="100%" /></a>
+<h3><a href="https://distiller.attafii.dev/">Distiller ↗</a></h3>
+<p>A focused place to discover research and technology news.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://draftr.attafii.dev/">Draftr ↗</a></h3>
+<p>A browser-based workspace for creating and working with PDFs, Word and Markdown documents.</p>
+<hr/>
+<h3><a href="https://foliomuse.attafii.dev/">FolioMuse ↗</a></h3>
+<p>Discover developer and designer portfolios, one thoughtful interface at a time.</p>
+<hr/>
+<h3><a href="https://clarityai.attafii.dev/">Clarity AI ↗</a></h3>
+<p>A VS Code extension for AI-assisted developer workflows.</p>
+</td>
+</tr>
+</table>
 
-| Lens | Question I ask | What I make |
-| :--- | :--- | :--- |
-| **Design** | Is it clear, useful, and enjoyable? | Interfaces, visual systems, motion and product experiences |
-| **Engineering** | Does it hold up beyond the demo? | Web applications, browser extensions, native Windows tools and mobile prototypes |
-| **Quality** | What could go wrong, and how do we prove it won't? | Reproducible tests, failure scenarios, accessibility and reliable release workflows |
+**On my workbench:** LeadProof, a local-first lead-delivery evidence toolkit for agencies (pilot); RoutineForge, a workflow marketplace in development.
 
-### My release checklist
+<br/>
 
-`IDEA → DESIGN → BUILD → BREAK → REFINE → SHIP`
+<img src="https://raw.githubusercontent.com/Attafii/Attafii/main/assets/att-build.svg" alt="02 — How I build" width="100%" />
 
-- Start with a real problem, not a stack.
-- Make the first useful version, then test the difficult paths.
-- Keep the work simple enough to maintain, polished enough to matter, and honest enough to trust.
+<table>
+<tr>
+<td width="33%" valign="top"><h3>◈ Design</h3><p>Make the first interaction feel intentional. Clarity, typography, motion and usability.</p></td>
+<td width="33%" valign="top"><h3>◇ Engineering</h3><p>Build for the next iteration, not only the first demo. Simple architecture and reliable behavior.</p></td>
+<td width="33%" valign="top"><h3>◎ Quality</h3><p>Test what can go wrong. My automotive QA background makes verification part of the creative process.</p></td>
+</tr>
+</table>
 
----
+<div align="center">
+  <p><b>IDEA → DESIGN → BUILD → BREAK → REFINE → SHIP</b></p>
+  <sub>Make it useful. Make it reliable. Make it memorable.</sub>
+</div>
 
-## Selected work
+<br/>
 
-| Product | What it does |
-| :--- | :--- |
-| [**Sakinah**](https://sakinah.attafii.dev/) | A calm Quran and Hadith companion for Chrome and Windows. [Chrome source](https://github.com/Attafii/Sakinah) · [Windows source](https://github.com/Attafii/Sakinah_Companion) |
-| [**Draftr**](https://draftr.attafii.dev/) | A browser-based document workspace for creating and working with PDFs, Markdown and Word files. |
-| [**Clarity AI**](https://clarityai.attafii.dev/) | A browser extension focused on AI-assisted reading and productivity. |
-| [**FolioMuse**](https://foliomuse.attafii.dev/) | A discovery platform for developer and designer portfolios. |
-| [**Cakey**](https://cakey.attafii.dev/) | A playful, customizable digital celebration and cake-building experience. |
-| [**Distiller**](https://distiller.attafii.dev/) | A focused research and technology news discovery experience. |
+<img src="https://raw.githubusercontent.com/Attafii/Attafii/main/assets/att-toolkit-contact.svg" alt="03 — Toolkit and contact" width="100%" />
 
-**Currently building:** LeadProof, a local-first lead-delivery evidence toolkit for web agencies; RoutineForge, a workflow marketplace in development.
-
-## Tools I reach for
-
-<div align="left">
+<div align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,cpp,py,cs,arduino,raspberrypi,docker,jenkins,azure,firebase,git,github,vscode,linux&perline=8" alt="Technology tools" />
 </div>
 
 - **Product engineering:** Next.js, React, TypeScript, Flutter, C# and Python
-- **Automotive QA:** HMI and infotainment testing, CANoe/CAPL, diagnostics and requirements-driven verification
-- **Design:** Figma, responsive UI, accessibility and motion
+- **Automotive QA:** HMI and infotainment, CANoe/CAPL, diagnostics, requirements-driven testing
+- **Design:** Figma, responsive interfaces, accessibility and motion
 
-## Let's build something worth using
-
-I'm interested in opportunities where engineering, product thinking, and quality meet.
-
-[Portfolio](https://attafii.dev/) · [LinkedIn](https://www.linkedin.com/in/ahmed-attafi/) · [Email](mailto:ahmed.attafi@outlook.com)
+<div align="center">
+  <h2>Let's make something worth using.</h2>
+  <p>Open to opportunities where product thinking, engineering and quality meet.</p>
+  <a href="https://attafii.dev/">Explore my portfolio ↗</a> · <a href="https://www.linkedin.com/in/ahmed-attafi/">Connect on LinkedIn ↗</a> · <a href="mailto:ahmed.attafi@outlook.com">Say hello ↗</a>
+</div>

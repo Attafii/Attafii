@@ -1,7 +1,3 @@
-<p align="center">
-  <a href="https://orbprint.vercel.app/#glass=4.WzQsIjI1MDQ0MDg4IiwiY2FydGhhZ2VhZGV2IixmYWxzZSxbIlR5cGVTY3JpcHQiLCJUeXBlU2NyaXB0IiwiVHlwZVNjcmlwdCIsIkphdmFTY3JpcHQiLCJUeXBlU2NyaXB0IiwiVHlwZVNjcmlwdCIsIlR5cGVTY3JpcHQiLCIiLCJKYXZhU2NyaXB0IiwiVHlwZVNjcmlwdCIsIkphdmFTY3JpcHQiLCJKYXZhU2NyaXB0IiwiVHlwZVNjcmlwdCIsIkMjIiwiVHlwZVNjcmlwdCIsIlR5cGVTY3JpcHQiLCJUeXBlU2NyaXB0Il0seyJidWlsZCI6InB1bHNlIiwiYXRtb3NwaGVyZSI6ImF1dG8iLCJmbG93IjoicXVpZXQiLCJwcmVzZW5jZSI6InN0YXRlbWVudCJ9LGZhbHNlLGZhbHNlXQ"><img src="https://orbprint.vercel.app/glass/ba6e96c45301706c907e85dffaedeb8b08a4a7b51c95c182d9cfd7a8b6e70061.gif" alt="My Orbprint"></a>
-</p>
-
 ![OpBento](https://opbento.vercel.app/api/bento/image?g=Attafii&z=5c5e8)
 
 <div align="center">
